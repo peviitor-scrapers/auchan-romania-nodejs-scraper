@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 6, STR BRAŞOV, NR.25, CAMERA 1, ET.4 |
 | Website | [https://www.auchan.ro](https://www.auchan.ro) |
 | Careers | [https://cariere.auchan.ro/joburi](https://cariere.auchan.ro/joburi) |
-| Last Scraped | 2026-12-06 |
+| Last Scraped | 2026-12-07 |
 
 ## Current Job Listings (75)
 
-_Generated: 2026-12-06T15:08:07.386Z_
+_Generated: 2026-12-07T18:16:49.440Z_
 
 ### Specialist Aprovizionare
 
