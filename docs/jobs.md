@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 6, STR BRAŞOV, NR.25, CAMERA 1, ET.4 |
 | Website | [https://www.auchan.ro](https://www.auchan.ro) |
 | Careers | [https://cariere.auchan.ro/joburi](https://cariere.auchan.ro/joburi) |
-| Last Scraped | 2026-12-07 |
+| Last Scraped | 2026-12-08 |
 
-## Current Job Listings (75)
+## Current Job Listings (76)
 
-_Generated: 2026-12-07T18:16:49.440Z_
+_Generated: 2026-12-08T17:37:23.887Z_
 
 ### Specialist Aprovizionare
 
@@ -369,6 +369,13 @@ _Generated: 2026-12-07T18:16:49.440Z_
 ### Operator vânzări polivalent
 
 - **URL:** [https://cariere.auchan.ro/job/operator-vanzari-polivalent-333022](https://cariere.auchan.ro/job/operator-vanzari-polivalent-333022)
+- **Work Mode:** on-site
+- **Location:** București
+- **Status:** scraped
+
+### Manager Asset si Expansiune
+
+- **URL:** [https://cariere.auchan.ro/job/manager-asset-si-expansiune-369292](https://cariere.auchan.ro/job/manager-asset-si-expansiune-369292)
 - **Work Mode:** on-site
 - **Location:** București
 - **Status:** scraped
