@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 6, STR BRAŞOV, NR.25, CAMERA 1, ET.4 |
 | Website | [https://www.auchan.ro](https://www.auchan.ro) |
 | Careers | [https://cariere.auchan.ro/joburi](https://cariere.auchan.ro/joburi) |
-| Last Scraped | 2026-12-09 |
+| Last Scraped | 2026-12-10 |
 
-## Current Job Listings (76)
+## Current Job Listings (77)
 
-_Generated: 2026-12-09T19:55:44.651Z_
+_Generated: 2026-12-10T21:54:54.487Z_
 
 ### Specialist Aprovizionare
 
@@ -341,6 +341,13 @@ _Generated: 2026-12-09T19:55:44.651Z_
 ### Vânzător produse proaspete
 
 - **URL:** [https://cariere.auchan.ro/job/vanzator-produse-proaspete-283167](https://cariere.auchan.ro/job/vanzator-produse-proaspete-283167)
+- **Work Mode:** on-site
+- **Location:** Timișoara
+- **Status:** scraped
+
+### Manager departamente comerciale
+
+- **URL:** [https://cariere.auchan.ro/job/manager-departamente-comerciale-283176](https://cariere.auchan.ro/job/manager-departamente-comerciale-283176)
 - **Work Mode:** on-site
 - **Location:** Timișoara
 - **Status:** scraped
