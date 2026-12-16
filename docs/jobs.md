@@ -14,7 +14,7 @@
 
 ## Current Job Listings (77)
 
-_Generated: 2026-12-16T01:53:18.977Z_
+_Generated: 2026-12-16T16:41:14.674Z_
 
 ### Specialist Aprovizionare
 
